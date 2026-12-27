@@ -13,7 +13,7 @@ minimumReleaseAgeExclude:
   - '@vitest/*'
 allowBuilds:
   esbuild: true
-  sharp: true
+  sharp: false
   workerd: true
 overrides:
   'vitest@*': '4.1.10'
